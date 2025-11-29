@@ -1,0 +1,36 @@
+{
+  "name": "UniversalSynSaveInstance",
+  "version": "2.0.0",
+  "description": "Enhanced Roblox game backup tool with terrain copying and original script preservation",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/saveinstance-new"
+  },
+  "keywords": [
+    "roblox",
+    "saveinstance",
+    "backup",
+    "game-saver",
+    "terrain",
+    "script-recovery",
+    "luau"
+  ],
+  "author": "Community Contributors",
+  "license": "MIT",
+  "features": {
+    "original_scripts": "Save original, unobfuscated scripts instead of bytecode",
+    "terrain_copy": "Full terrain data preservation and export",
+    "smart_caching": "Efficient script caching system",
+    "multi_format": "Support for both .rbxlx and .rbxmx files",
+    "safety_modes": "Multiple safety options to prevent detection",
+    "advanced_filtering": "Selective instance and property filtering"
+  },
+  "requirements": {
+    "executor": "Any modern Roblox executor with script support",
+    "features": [
+      "HttpGet support (for LinkedSource recovery)",
+      "Writefile function",
+      "Instance creation capabilities"
+    ]
+  }
+}

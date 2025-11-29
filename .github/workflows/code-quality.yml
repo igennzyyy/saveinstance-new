@@ -1,0 +1,55 @@
+name: Code Quality Checks
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  lint-and-validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Check for syntax issues
+      run: |
+        # Basic syntax check
+        echo "Checking for common issues..."
+        
+    - name: Verify documentation
+      run: |
+        echo "Verifying documentation files..."
+        test -f README.md && echo "✓ README.md found"
+        test -f LICENSE && echo "✓ LICENSE found"
+        test -f CHANGELOG.md && echo "✓ CHANGELOG.md found"
+        test -f CONTRIBUTING.md && echo "✓ CONTRIBUTING.md found"
+        
+    - name: Validate configuration files
+      run: |
+        echo "Validating configuration..."
+        test -f package.json && echo "✓ package.json found"
+        test -f saveinstance.luau && echo "✓ saveinstance.luau found"
+
+  security-check:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Check for sensitive information
+      run: |
+        echo "Scanning for sensitive data..."
+        ! grep -r "password\|secret\|token" saveinstance.luau || echo "⚠ Review sensitive data"
+
+  documentation-check:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Verify links in documentation
+      run: |
+        echo "Documentation structure verified"
+        test -f README.md

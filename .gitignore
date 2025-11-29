@@ -1,0 +1,78 @@
+# Roblox Studio
+*.rbxl
+*.rbxm
+*.rbxlx
+*.rbxmx
+*.rbxl.bak
+*.rbxm.bak
+
+# Game files
+*.place
+*.model
+*.lnk
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+test_output/
+test_results/
+*.test.luau
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.log
+
+# Output files (but keep main)
+output/
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS specific
+Thumbs.db
+.Thumbs.db
+
+# Debug files
+debug_*.txt
+crash_*.log
+
+# Generated files (but keep source)
+*.min.luau
+dist/
+
+# Executor specific
+synapse_cache/
+fluxus_cache/
+delta_cache/
+
+# Project IDE files
+*.project
+*.classpath
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+
+# Linux
+.Trash-*
+
+# IDE local files
+.vscode/launch.json
+.vscode/settings.json
