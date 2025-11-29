@@ -78,18 +78,18 @@ saveinstance({
 
 ---
 
-## Installation Methods
+## Installation
 
 ### Method 1: Direct Script Execution (Recommended)
 
 **Step 1:** Copy the URL
 ```
-https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau
+https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau
 ```
 
 **Step 2:** Execute in your executor
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 ```
 
 **Advantages:**

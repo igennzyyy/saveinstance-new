@@ -42,7 +42,7 @@ A powerful Roblox game saving tool that preserves the complete game structure, i
 
 ### Method 1: Direct Script Loading
 ```lua
-local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true), "saveinstance")()
+local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true), "saveinstance")()
 ```
 
 ### Method 2: Copy & Paste

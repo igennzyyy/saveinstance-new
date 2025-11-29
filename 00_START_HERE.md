@@ -216,24 +216,24 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/saveinstance
 
 ### Save Games
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/saveinstance-new/main/saveinstance.luau", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 ```
 
 ### Save with Original Scripts
 ```lua
-local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/saveinstance-new/main/saveinstance.luau", true))()
+local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 si({ SaveOriginalScripts = true })
 ```
 
 ### Copy Terrain Too
 ```lua
-local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/saveinstance-new/main/saveinstance.luau", true))()
+local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 si({ SaveOriginalScripts = true, CopyTerrain = true })
 ```
 
 ### Advanced Usage
 ```lua
-local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/saveinstance-new/main/saveinstance.luau", true))()
+local si = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 si({
     SaveOriginalScripts = true,
     CopyTerrain = true,

@@ -6,7 +6,7 @@ Get started with UniversalSynSaveInstance in 5 minutes!
 
 ```lua
 -- Copy and paste this into your executor:
-loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 ```
 
 Done! Your game is now being saved. 🎉
@@ -27,7 +27,7 @@ After running the script, you'll have:
 
 ### Save Entire Game (Recommended)
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 ```
 
 ### Save With Custom Filename

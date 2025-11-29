@@ -17,7 +17,7 @@ Comprehensive examples for using UniversalSynSaveInstance in different scenarios
 ### Example 1: Simple Game Save
 
 ```lua
-local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 
 -- Save with default options
 saveinstance()
@@ -34,7 +34,7 @@ saveinstance()
 ### Example 2: Save with Custom Filename
 
 ```lua
-local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 
 saveinstance({
     FilePath = "MyFirstBackup"
@@ -50,7 +50,7 @@ saveinstance({
 ### Example 3: Quick Script-Only Save
 
 ```lua
-local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/yourusername/saveinstance-new/main/saveinstance.luau", true))()
+local saveinstance = loadstring(game:HttpGet("https://raw.githubusercontent.com/igennzyyy/saveinstance-new/main/saveinstance.luau", true))()
 
 saveinstance({
     mode = "scripts",
